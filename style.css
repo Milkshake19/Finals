@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter';
+  background: url('background.png') no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  color: #000;
+}
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #fff;
+  border-bottom: 1px solid #ccc;
+}
+.left-links a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.left-links .icon-img {
+  width: 18px;  
+  height: 18px;
+  object-fit: contain;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.left-links {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-right {
+    color: #1497E2;
+  display: flex;
+  gap: 65px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #0074cc;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+
+.main-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+  gap: 600px;
+  flex-wrap: wrap;
+}
+
+.box {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 40px 30px;
+  border-radius: 12px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.main-icon {
+  height: 70px;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 14px;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.button {
+  display: inline-block;
+  background-color: #a3aeba;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.button:hover {
+  background-color: #000000;
+}
+
+.bottom-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  text-align: center;
+  padding: 30px 20px;
+  background-color: rgba(255, 255, 255, 0.95);
+  font-size: 14px;
+  color: #000;
+  line-height: 1.6;
+  gap: 20px;
+}
+
+.bottom-footer div {
+  min-width: 160px;
+}
+@media (max-width: 768px) {
+  .main-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .nav-left, .nav-right {
+    width: 100%;
+    justify-content: flex-start;
+  }
+  .nav-left {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .left-links, .nav-right {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .main-content{
+    padding: 80px 0px 0px 80px;
+    width: 80%;
+    gap: 300px;
+  }
+}
